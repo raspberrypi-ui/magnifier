@@ -566,7 +566,7 @@ int main (int argc, char *argv[])
                 if (ev.type == ButtonRelease)
                 {
                     drag = 0;
-                    system ("lxpanelctl command magnifier pos");
+                    system ("lxpanelctl-pi command magnifier pos");
                 }
                 if (ev.type == MotionNotify && drag) XMoveWindow (dsp, topwin, posx - (dstw / 2), posy - (dsth / 2));
             }

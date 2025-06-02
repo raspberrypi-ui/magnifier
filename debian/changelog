@@ -1,3 +1,9 @@
+mage-rpi (1.0) trixie; urgency=medium
+
+  * Rebuild for trixie
+
+ -- Simon Long <simon@raspberrypi.com>  Mon, 02 Jun 2025 13:12:12 +0100
+
 mage-rpi (0.4) bookworm; urgency=medium
 
   * Package renamed
