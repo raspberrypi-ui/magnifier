@@ -8,7 +8,7 @@ Homepage: https://www.raspberrypi.org/
 
 Package: mage-rpi
 Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}, libx11-6, libxext6, libxcomposite1, libxrender1, libatspi2.0-0, lxplug-magnifier
+Depends: ${shlibs:Depends}, ${misc:Depends}, libx11-6, libxext6, libxcomposite1, libxrender1, libatspi2.0-0, lxplug-magnifier | lpplug-magnifier
 Replaces: mage (<= 0.3)
 Breaks: mage (<= 0.3)
 Description: Virtual magnifier application

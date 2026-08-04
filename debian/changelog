@@ -1,3 +1,9 @@
+mage-rpi (1.1) trixie; urgency=medium
+
+  * Make compatible with lpplug-magnifier
+
+ -- Simon Long <simon@raspberrypi.com>  Tue, 04 Aug 2026 08:13:36 +0100
+
 mage-rpi (1.0) trixie; urgency=medium
 
   * Rebuild for trixie
